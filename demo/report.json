@@ -1,0 +1,57 @@
+{
+ "selection_mode": "content analysis (no retention data available)",
+ "clips": [
+  {
+   "clip": 1,
+   "start": 1219.39,
+   "end": 1272.12,
+   "duration": 52.73,
+   "opening_line": "We have vowed that we shall not see and understand it yet the vows of this nation can only be fulfilled if we in this nation are first and therefore we intend to be first in",
+   "closing_line": "to solve them for the good of all men and to become the world's leading space-faring nation.",
+   "why": "strong opening line; key topics: nation, solve, first",
+   "score": 4.47,
+   "files": [
+    "clip1_9x16.mp4",
+    "clip1_1x1.mp4"
+   ],
+   "crop": "face-centred (x=0.63, 8/8 frames with a face)",
+   "active_area": "642:480:106:0",
+   "cut_rule": "starts at a sentence start, ends at a sentence end inside the following pause"
+  },
+  {
+   "clip": 2,
+   "start": 1286.93,
+   "end": 1316.2,
+   "duration": 29.27,
+   "opening_line": "For space science like nuclear science and all technology has no conscience of its own whether it will become a force for good or ill depends on man and only if the United States occupies a position of preeminence can we help decide whether this new ocean will be left in or of war.",
+   "closing_line": "For space science like nuclear science and all technology has no conscience of its own whether it will become a force for good or ill depends on man and only if the United States occupies a position of preeminence can we help decide whether this new ocean will be left in or of war.",
+   "why": "strong opening line; key topics: science, whether, like",
+   "score": 3.9,
+   "files": [
+    "clip2_9x16.mp4",
+    "clip2_1x1.mp4"
+   ],
+   "crop": "face-centred (x=0.58, 8/8 frames with a face)",
+   "active_area": "642:480:106:0",
+   "cut_rule": "starts at a sentence start, ends at a sentence end inside the following pause"
+  },
+  {
+   "clip": 3,
+   "start": 1393.16,
+   "end": 1419.05,
+   "duration": 25.89,
+   "opening_line": "We choose to go to the moon and this decade and do the other things not because they are easy but because they are hard because that goal will serve to organize and measure the best of our energies and skills because that challenge is one that we are willing to accept,",
+   "closing_line": "one we are unwilling to postpone and one we intend to win and the others too.",
+   "why": "strong opening line; delivery energy 1.34x the talk average; key topics: because, things, easy",
+   "score": 5.57,
+   "files": [
+    "clip3_9x16.mp4",
+    "clip3_1x1.mp4"
+   ],
+   "crop": "face-centred (x=0.56, 8/8 frames with a face)",
+   "active_area": "642:480:106:0",
+   "cut_rule": "starts at a sentence start, ends at a sentence end inside the following pause"
+  }
+ ],
+ "unavailable_formats": []
+}
